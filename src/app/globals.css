@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f7f6f3;
+  --bg-elevated: #ffffff;
+  --ink: #141414;
+  --muted: #6b6b6b;
+  --line: #e8e6e1;
+  --accent: #ffb951;
+  --accent-strong: #e8a030;
+  --accent-soft: #fff4e0;
+  --dark: #0d0d1a;
+  --dark-elevated: #161625;
+  --paper: #f7f6f3;
+  --focus: #ffb951;
+  --radius-pill: 9999px;
+  --radius-card: 20px;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-dark: var(--dark);
+  --color-dark-elevated: var(--dark-elevated);
+  --color-paper: var(--paper);
+  --color-focus: var(--focus);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+::selection { background: var(--accent); color: var(--dark); }
+.container-page {
+  width: 100%; max-width: 1200px; margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+.text-balance { text-wrap: balance; }
+.hl {
+  display: inline; background: var(--accent); color: var(--dark);
+  padding: 0.05em 0.2em; border-radius: 0.15em;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+.on-dark { background: var(--dark); color: #f5f5f5; }
+.btn-pill {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.7rem 1.25rem; border-radius: var(--radius-pill);
+  font-weight: 600; font-size: 0.9rem;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+.btn-pill:hover { transform: translateY(-1px); }
+.btn-accent { background: var(--accent); color: var(--dark); }
+.btn-accent:hover { background: var(--accent-strong); }
+.btn-ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+.btn-ghost:hover { background: var(--bg-elevated); border-color: var(--muted); }
+@keyframes hero-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.hero-marquee { animation: hero-marquee 45s linear infinite; }
