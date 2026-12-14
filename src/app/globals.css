@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+/* Explicit source scan — ensures utilities generate on Vercel */
+@source "../**/*.{js,ts,jsx,tsx}";
+@source "../../src/**/*.{js,ts,jsx,tsx}";
+
 :root {
   --bg: #f7f6f3;
   --bg-elevated: #ffffff;
