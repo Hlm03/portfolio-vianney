@@ -1,18 +1,10 @@
-# Portfolio — H. Vianney HADONOU (Hlm DESIGN)
+# Portfolio V1 (production)
 
-Live : [portfolio-vianney.vercel.app](https://portfolio-vianney.vercel.app)
+**Live :** [portfolio-vianney.vercel.app](https://portfolio-vianney.vercel.app)
 
-**Stack** : Next.js App Router · React · Tailwind CSS · Framer Motion · Geist
+Version **statique** en production (HTML / CSS / JS).
 
-Couleurs : accent `#FFB951`, dark `#0D0D1A` (identité V1 conservée).
+La **V2** (Next.js) se développe dans le repo dédié :
+[Hlm03/portfolio-vianney-v2](https://github.com/Hlm03/portfolio-vianney-v2)
 
-## Dev
-
-```bash
-npm install
-npm run dev
-```
-
-## Deploy Vercel
-
-Framework preset **Next.js**. Même projet / même URL qu’avant.
+Quand la V2 sera finalisée, elle remplacera ce déploiement.
